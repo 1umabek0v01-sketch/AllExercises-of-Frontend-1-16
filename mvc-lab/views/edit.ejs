@@ -1,0 +1,8 @@
+<h1>Редактировать пользователя</h1>
+
+<form method="post" action="/users/edit/<%= user.id %>">
+  <input type="text" name="name" value="<%= user.name %>" required />
+  <button type="submit">Сохранить</button>
+</form>
+
+<a href="/users">Назад</a>

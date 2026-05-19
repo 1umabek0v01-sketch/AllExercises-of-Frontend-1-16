@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Users</title>
+</head>
+<body>
+
+<h1>Список пользователей</h1>
+
+<a href="/create">Добавить</a>
+
+<table border="1">
+<tr>
+  <th>Name</th>
+  <th>Age</th>
+  <th>Actions</th>
+</tr>
+
+{{#each users}}
+<tr>
+  <td>{{this.name}}</td>
+  <td>{{this.age}}</td>
+  <td>
+    <a href="/edit/{{this.id}}">Edit</a>
+
+    <form action="/delete/{{this.id}}" method="POST" style="display:inline;">
+      <button>Delete</button>
+    </form>
+  </td>
+</tr>
+{{/each}}
+
+</table>
+
+</body>
+</html>

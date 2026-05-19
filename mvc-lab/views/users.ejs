@@ -1,0 +1,17 @@
+<h1>Пользователи</h1>
+
+<ul>
+<% users.forEach(user => { %>
+  <li>
+    <%= user.name %>
+
+    <a href="/users/delete/<%= user.id %>">❌</a>
+    <a href="/users/edit/<%= user.id %>">✏️</a>
+  </li>
+<% }) %>
+</ul>
+
+<form method="post" action="/users">
+  <input type="text" name="name" placeholder="Имя" required />
+  <button type="submit">Добавить</button>
+</form>

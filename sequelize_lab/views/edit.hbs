@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit User</title>
+</head>
+<body>
+
+<h1>Редактирование</h1>
+
+<form method="POST" action="/edit">
+  <input type="hidden" name="id" value="{{user.id}}">
+
+  <input name="name" value="{{user.name}}"><br><br>
+  <input name="age" value="{{user.age}}"><br><br>
+
+  <button>Update</button>
+</form>
+
+<a href="/">Back</a>
+
+</body>
+</html>
